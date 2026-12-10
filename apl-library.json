@@ -3,7 +3,7 @@
  "package": "tinyhtml",
  "version": "1.0.0",
  "title": "مكتبة tinyhtml للغة APL",
- "description": "مكتبة tinyhtml للغة APL. كلمات عربية للغة APL تلف حزمة tinyhtml.",
+ "description": "توليد HTML5 آمن ومضغوط بأسماء عربية: الوسوم والدمج.",
  "entry": "tinyhtml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
